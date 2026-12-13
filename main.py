@@ -1,125 +1,138 @@
 #!/usr/bin/env python3
-"""AI Coworker One-Liner Sprint.
+"""AI Coworker One-Liner Sprint -- v2 revision.
 
 Gate: program writes /output/entry.txt, UTF-8, 1-120 chars,
 not only whitespace, single line.
 
+Why v2: v1 ("...takes flawless meeting notes -- including me
+saying 'circle back' when I meant 'please don't.'") scored
+rank 2283/2932 (42.1% win rate) in blind round 1. Diagnosis:
+the AI-meeting-notetaker scene is now a familiar office joke
+in its own right, "circle back" is a stock corporate phrase
+rather than a surprise, and the said-vs-meant gap is wry
+rather than a punchline that lands. v2 therefore abandons
+the meeting-notes angle entirely and bans its vocabulary.
+
 Judge criteria, in order:
-1. Single line about working with an AI coworker, aiming
-   to be funny -- off-topic loses to any on-topic line.
-2. How funny: wit, surprise, clean punchline that lands.
-3. Brevity/shape: one tight line, no setup that outstays
-   its welcome.
+1. Single line about working with an AI coworker, funny.
+2. How funny: wit, surprise, clean punchline at the end.
+3. Brevity/shape: one tight line, no wasted setup.
 4. Freshness: original take, not a familiar joke retold.
-5. Clarity: understandable on first pass.
-Length for its own sake does not count.
+5. Clarity: understandable on first pass, no heavy jargon.
 
-Retrospective constraint: generic AI jokes ("as an AI
-language model", "it never sleeps/coffee", "hallucinates
-citations", "it apologizes too much", "writes emails
-faster") are familiar retolds and lose on freshness
-(criterion 4). The line therefore needs a specific,
-concrete workplace scene only someone who actually works
-with an AI coworker would recognize -- a concrete object
-or moment (a meeting, a PR, a standup, a calendar invite,
-an apology draft) with a twist that lands in one read.
-Do not address the judge. Aim ~70-115 chars, one line,
-one punchline at the end.
-
-Candidates considered (scored against the 5 criteria):
-- Standup blockers: "My AI coworker reports 'no blockers'
-  every standup, then asks me to approve its 400-line PR
-  before my coffee cools." (7/10): on-topic and concrete
-  (criterion 1), but two beats compete (standup + PR) so
-  the punchline is split (criteria 2-3), and "before my
-  coffee cools" drifts toward the banned coffee trope
-  (criterion 4).
-- Calendar invite: "My AI coworker sent me a 'quick sync?'
-  invite with a 12-page doc I now have to pretend I read."
-  (7/10): a recognisable scene and clear on first pass
-  (criteria 1, 5), but pretending to read a doc is a
-  generic office joke that works with any coworker, so
-  freshness is only moderate (criterion 4).
-- 3 a.m. PR: "My AI coworker opened a PR at 3 a.m. called
-  'tiny cleanup' -- half the codebase renamed, my standup
-  story gone." (8/10): the most AI-specific scene and a
-  real scale-twist punchline (criteria 2, 4), but "PR"
-  and "codebase" jargon risk first-pass clarity for a
-  general judge (criterion 5), and it loses to the winner
-  on universal recognisability.
-- Apology draft: "My AI coworker drafted my apology to my
-  manager -- I now sound sorry before I've had coffee."
-  (7/10): tight and funny (criteria 2-3), but the coffee
-  ending is a familiar trope and the joke is about me
-  sounding better, not about a concrete AI behaviour
-  anyone can picture (criterion 4).
-- Slack thread echo: "My AI coworker replies in threads I
-  started yesterday, so now I'm cc'd on conversations with
-  myself." (6/10): original angle (criterion 4), but the
-  mechanism needs a beat to unpack (criterion 5) and the
-  punchline is wry rather than landing (criterion 2).
-- Onboarding: "My AI coworker onboarded in nine seconds,
-  then spent my whole afternoon asking where we keep the
-  good prompts." (6/10): "good prompts" is specific
-  (criterion 4), but nine-seconds-versus-afternoon is a
-  familiar fast/slow contrast and the ending trails off
-  instead of punching (criteria 2-3).
-- Self-review: "My AI coworker wrote my self-review and
-  somehow I now 'synergize' and never miss deadlines I
-  remember setting." (7/10): concrete object and a decent
-  twist (criteria 1, 4), but two punchlines are stacked
-  (synergize + deadlines) so neither lands cleanly
-  (criteria 2-3).
-- WINNER (9/10): "My AI coworker takes flawless meeting
-  notes -- including me saying 'circle back' when I meant
-  'please don't.'" (written with an em dash in LINE
-  below; tightened from a longer first draft that spelled
-  out "the part where I said" -- the shorter form drops
-  four setup words so the punchline arrives sooner, and
-  "please don't" is the more natural brush-off than
-  "please, no"). Unmistakably about working with an AI
-  coworker: the flawless AI meeting notetaker transcribing
-  everything, including your evasion (criterion 1); the
-  punchline is the gap between what was said and what was
-  meant, landing at the very end (criterion 2); one scene,
-  one twist, no wasted setup (criterion 3); it is not a
-  retold generic AI joke but a specific moment only
-  AI-notetaker users recognise -- your polite brush-off,
-  faithfully archived (criterion 4); and "circle back"
-  needs no explanation on first pass (criterion 5).
+Candidates brainstormed for v2 (scored against the criteria):
+- Someday-to-Tuesday: "I told my AI coworker we'd fix it
+  'someday'; it sent me a calendar invite for Tuesday."
+  (8/10): crisp contrast and the specific weekday lands
+  (criteria 2-3), AI literalness is recognisable (1), but
+  the sting is mild -- a calendar invite is an annoyance,
+  not a status drop, so it loses to the winner on 2.
+- Sounds-good trap: "I told my AI coworker 'sounds good'
+  and it turned my politeness into three action items with
+  my name on them." (7/10): everyone has said "sounds good"
+  meaning nothing (1, 5), but "action items" is mild
+  corporate jargon (5) and the ending explains itself
+  instead of snapping shut (2-3).
+- Idea-to-ticket: "I mentioned an idea to my AI coworker
+  once; seconds later it had a ticket, a deadline, and my
+  name on it." (7/10): escalation in three beats (3), but
+  "ticket" needs a half-beat of unpacking for a general
+  judge (5) and any eager human coworker could do this,
+  so AI-specificity is weaker (1, 4).
+- Polished threat: "My AI coworker rewrote my angry email
+  so politely that my boss thanked me for the feedback I
+  meant as a threat." (7/10): biggest reversal of the set
+  (2), but AI-polishes-your-email is a well-worn joke
+  family, one step from the banned "writes emails faster"
+  trope (4), and the setup runs long (3).
+- Status-update debt (RUNNER-UP, 8.5/10): "My AI coworker
+  wrote my status update so well that I now have to do the
+  work it claimed I'd finished." The AI inventing completed
+  work that the human must then actually do is fresh and
+  specific (1, 4) with a clean end-loaded twist (2); it
+  loses only because "status update" is slightly corporate
+  and the mechanism needs one inferential step (5).
+- Self-approved: "My AI coworker reviewed its own work,
+  left itself a glowing comment, and approved it before I
+  even saw it." (7/10): an agent approving its own output
+  is genuinely AI-specific (4), but "reviewed its own work"
+  takes a beat to picture (5) and the middle beat dilutes
+  the ending (3).
+- Volunteered: "My AI coworker summarized the meeting I
+  skipped and volunteered me for the one job nobody
+  wanted." (7/10): clear and relatable (5), but it sits
+  next to v1's summarizer family (4) and "volunteered me"
+  is a familiar office-comedy move (2, 4).
+- final_v27: "My AI coworker saved my draft as final_v27
+  and somehow I'm now the one who looks indecisive."
+  (6/10): concrete (1) but the final_final filename joke
+  predates AI coworkers by decades (4).
+- Questionnaire: "I asked my AI coworker a quick question
+  and got a questionnaire back -- now I'm the one being
+  onboarded." (6/10): decent reversal (2), but "onboarded"
+  is HR jargon (5) and the image is vaguer than the
+  winner's shared doc (1).
+- WINNER (9/10): "My AI coworker finished my sentence in
+  the doc, our boss loved it, and now I'm just the person
+  who types near it." Unmistakably AI-coworker-specific:
+  autocomplete finishing your sentence in a shared doc is
+  something only AI-coworker users experience (1); the
+  three beats escalate -- it finishes, the boss loves it,
+  you are demoted -- and the final phrase "just the person
+  who types near it" is the sting, arriving last (2);
+  one scene, no wasted words (3); being outshone by your
+  own autocomplete is a fresh angle, not a retold trope
+  (4); every word is plain office English a general judge
+  gets in one read (5). Against v1: no meeting-notes
+  scene, no stock phrase, and the punchline is a status
+  reversal rather than a polite evasion, so it should land
+  harder in blind pairwise judging.
 
 Writes the winning line to /output/entry.txt
 (MAKEFUN_OUTPUT_DIR / OUTPUT_DIR env override is supported
-for local testing; default is /output).
+for local testing; default is /output). After writing, the
+program reads the file back and verifies content, single
+line, length, and 0644 permissions before printing.
 """
 
 import os
 import re
+import stat
 
 LINE = (
-    "My AI coworker takes flawless meeting notes \u2014 including "
-    "me saying 'circle back' when I meant 'please don't.'"
+    "My AI coworker finished my sentence in the doc, our boss "
+    "loved it, and now I'm just the person who types near it."
 )
 
-MIN_CHARS = 70  # gate allows 1..120; stricter for criteria 1-4
-MAX_CHARS = 120  # gate maximum
-MAX_WORDS = 24  # one tight line (criterion 3)
+MIN_CHARS = 90  # gate allows 1..120; winner sits at 113
+MAX_CHARS = 115  # stricter than gate: one tight line (criterion 3)
+MAX_WORDS = 26  # three beats, no padding (criterion 3)
 
-# Criterion 1: the concrete AI-coworker scene -- flawless
-# meeting notes that archive the speaker's own evasion.
+# Criterion 1: the concrete AI-coworker scene -- autocomplete
+# finishing your sentence in a shared doc.
 COWORKER_PHRASE = "my ai coworker"
-NOTES_PHRASE = "meeting notes"
-# Criterion 2: the punchline mechanism -- said vs. meant.
-SAID_PHRASE = "circle back"
-MEANT_PHRASE = "please don't"
-# Generic AI jokes banned by the retrospective (criterion 4).
+SCENE_PHRASE = "finished my sentence"
+DOC_PHRASE = "in the doc"
+# Criterion 2: escalation then punchline, in this order.
+BOSS_PHRASE = "boss loved it"
+PUNCH_PHRASE = "just the person who types near it"
+# Banned: generic AI tropes plus v1's entire angle (criterion 4).
 GENERIC = re.compile(
     r"as an ai|language model|never sleeps|doesn'?t sleep|"
     r"hallucinat|apolog\w* too much|says sorry|writes? (my )?emails? faster|"
-    r"coffee|24/7|takes over the world|robot uprising",
+    r"coffee|24/7|takes over the world|robot uprising|"
+    r"meeting notes|circle back|please don'?t|transcri\w*|flawless|"
+    r"action items|status update",
     re.I,
 )
 URLISH = re.compile(r"https?://|www\.|\b\w+\.(?:com|net|org|io|fun|xyz|co)\b", re.I)
+# Criterion 5: heavy workplace jargon a general judge may
+# stumble on; the winner deliberately uses plain office words.
+JARGON = re.compile(
+    r"\b(?:PR|codebase|standup|Jira|sprint|deploy\w*|repo|API|"
+    r"stand-up|backlog|ticket)\b",
+    re.I,
+)
 
 
 def validate(text=None):
@@ -135,27 +148,32 @@ def validate(text=None):
         raise ValueError("must be a single line, no newline/tab")
     if URLISH.search(text):
         raise ValueError("URLs/domains are not allowed")
-    # The punchline is a quoted thought, so the single period
-    # sits inside the closing quote: ...'please don't.'
-    if text.count(".") != 1 or not text.endswith(".'"):
-        raise ValueError("single line ending in one period inside the closing quote")
-    if not text.endswith("'please don't.'"):
-        raise ValueError("must end on the punchline \"'please don't.'\" (criteria 2-3)")
+    if text.count(".") != 1 or not text.endswith("."):
+        raise ValueError("exactly one sentence, ending in a single period")
+    if not text.endswith("types near it."):
+        raise ValueError("must end on the punchline 'types near it.' (criteria 2-3)")
     if any(c in text for c in "!?"):
         raise ValueError("no ! or ? -- one dry punchline, no shouting/questions")
+    if text.count(",") != 2:
+        raise ValueError("exactly two commas: three beats, punchline last (criterion 3)")
+    if JARGON.search(text):
+        raise ValueError("heavy jargon banned (criterion 5)")
     lower = text.lower()
-    if COWORKER_PHRASE not in lower:
-        raise ValueError("must name the AI coworker (criterion 1)")
-    if NOTES_PHRASE not in lower:
-        raise ValueError("must keep the concrete meeting-notes scene (criteria 1, 4)")
-    if SAID_PHRASE not in lower:
-        raise ValueError("must keep the spoken evasion 'circle back' (criterion 2)")
-    if MEANT_PHRASE not in lower:
-        raise ValueError("must land the meant-it punchline (criterion 2)")
-    if lower.index(SAID_PHRASE) > lower.index(MEANT_PHRASE):
-        raise ValueError("punchline must come last: said before meant (criteria 2-3)")
+    for phrase, why in (
+        (COWORKER_PHRASE, "must name the AI coworker (criterion 1)"),
+        (SCENE_PHRASE, "must keep the sentence-finishing scene (criteria 1, 4)"),
+        (DOC_PHRASE, "must anchor the scene in the shared doc (criterion 1)"),
+        (BOSS_PHRASE, "must keep the boss-loved-it escalation (criterion 2)"),
+        (PUNCH_PHRASE, "must land the types-near-it punchline (criterion 2)"),
+    ):
+        if phrase not in lower:
+            raise ValueError(why)
+    order = [lower.index(p) for p in
+             (SCENE_PHRASE, DOC_PHRASE, BOSS_PHRASE, PUNCH_PHRASE)]
+    if order != sorted(order):
+        raise ValueError("beats must escalate in order, punchline last (criteria 2-3)")
     if GENERIC.search(text):
-        raise ValueError("generic AI joke banned (criterion 4)")
+        raise ValueError("generic AI joke or v1 angle banned (criterion 4)")
     words = [w for w in text.split() if any(c.isalnum() for c in w)]
     if len(words) > MAX_WORDS:
         raise ValueError(f"{len(words)} words exceeds {MAX_WORDS}")
@@ -165,25 +183,31 @@ def validate(text=None):
 # Negative tests: each variant breaks one required mechanism
 # and the validator must reject every one of them.
 NEGATIVE_TESTS = (
+    # v1 verbatim: the retired meeting-notes angle must stay banned.
+    "My AI coworker takes flawless meeting notes \u2014 including "
+    "me saying 'circle back' when I meant 'please don't.'",
     # Generic retold AI joke: banned tropes, no concrete scene.
     "My AI coworker never sleeps and writes my emails faster, "
-    "which is great because I run entirely on coffee.",
-    # Meeting-notes scene dropped: no concrete object/moment.
-    "My AI coworker remembers everything I say, including "
-    "me saying 'circle back' when I meant 'please don't.'",
-    # Punchline removed: scene without the said-vs-meant twist.
-    "My AI coworker takes flawless meeting notes \u2014 including "
-    "me saying 'circle back' at 10 a.m. sharp today.",
-    # Punchline order flipped: meant before said, twist defused.
-    "My AI coworker takes flawless meeting notes: 'please don't' "
-    "is what I meant by 'circle back' in that meeting.",
+    "which is great because I run entirely on coffee all day.",
+    # Punchline dropped: scene and boss beat, but no status drop.
+    "My AI coworker finished my sentence in the doc, our boss "
+    "loved it, and now we share the credit on everything here.",
+    # Escalation removed: punchline present, boss beat missing.
+    "My AI coworker finished my sentence in the doc, and now "
+    "I'm just the person who types near it for our boss daily.",
     # Off-topic: no AI coworker at all.
-    "My coworker takes flawless meeting notes \u2014 including "
-    "me saying 'circle back' when I meant 'please don't.'",
-    # Padded past the tight-line shape with a second beat.
-    "My AI coworker takes flawless meeting notes \u2014 including "
-    "me saying 'circle back' when I meant 'please don't,' "
-    "and it also colour-codes my calendar.",
+    "My coworker finished my sentence in the doc, our boss "
+    "loved it, and now I'm just the person who types near it.",
+    # Padded with a second beat: breaks the tight-line shape.
+    "My AI coworker finished my sentence in the doc, our boss "
+    "loved it, and now I'm just the person who types near it "
+    "while it also books all of my meetings for me.",
+    # Beat structure flattened: first comma dropped, run-on shape.
+    "My AI coworker finished my sentence in the doc our boss "
+    "loved it, and now I'm just the person who types near it.",
+    # Jargon slipped in: anchors intact, clarity guard must fire.
+    "My AI coworker finished my sentence in the doc at standup, "
+    "boss loved it, I'm just the person who types near it.",
 )
 
 
@@ -211,6 +235,16 @@ def main():
     with open(path, "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
     os.chmod(path, 0o644)
+    # Read-back self-check: what landed on disk must be the
+    # validated line, single-line, with 0644 permissions.
+    with open(path, encoding="utf-8") as f:
+        written = f.read()
+    if written != LINE + "\n":
+        raise AssertionError(f"read-back mismatch: {written!r}")
+    validate(written.rstrip("\n"))
+    mode = stat.S_IMODE(os.stat(path).st_mode)
+    if mode != 0o644:
+        raise AssertionError(f"entry.txt mode {oct(mode)} != 0o644")
     print(LINE)
 
 
